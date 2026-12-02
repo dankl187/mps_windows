@@ -1,0 +1,188 @@
+[
+  {
+    "directory": "C:\\mps_windows\\freebayes\\build",
+    "command": "\"c++\" \"-Ilibcustom_seqlib.a.p\" \"-I.\" \"-I..\" \"-I../contrib/SeqLib\" \"-fdiagnostics-color=always\" \"-D_GLIBCXX_ASSERTIONS=1\" \"-D_FILE_OFFSET_BITS=64\" \"-std=c++17\" \"-O3\" \"-Wno-maybe-uninitialized\" \"-D_USE_MATH_DEFINES\" \"-DTTMATH_NOASM\" -MD -MQ libcustom_seqlib.a.p/contrib_SeqLib_src_BamReader.cpp.obj -MF \"libcustom_seqlib.a.p/contrib_SeqLib_src_BamReader.cpp.obj.d\" -o libcustom_seqlib.a.p/contrib_SeqLib_src_BamReader.cpp.obj \"-c\" ../contrib/SeqLib/src/BamReader.cpp",
+    "file": "../contrib/SeqLib/src/BamReader.cpp",
+    "output": "libcustom_seqlib.a.p/contrib_SeqLib_src_BamReader.cpp.obj"
+  },
+  {
+    "directory": "C:\\mps_windows\\freebayes\\build",
+    "command": "\"c++\" \"-Ilibcustom_seqlib.a.p\" \"-I.\" \"-I..\" \"-I../contrib/SeqLib\" \"-fdiagnostics-color=always\" \"-D_GLIBCXX_ASSERTIONS=1\" \"-D_FILE_OFFSET_BITS=64\" \"-std=c++17\" \"-O3\" \"-Wno-maybe-uninitialized\" \"-D_USE_MATH_DEFINES\" \"-DTTMATH_NOASM\" -MD -MQ libcustom_seqlib.a.p/contrib_SeqLib_src_BamRecord.cpp.obj -MF \"libcustom_seqlib.a.p/contrib_SeqLib_src_BamRecord.cpp.obj.d\" -o libcustom_seqlib.a.p/contrib_SeqLib_src_BamRecord.cpp.obj \"-c\" ../contrib/SeqLib/src/BamRecord.cpp",
+    "file": "../contrib/SeqLib/src/BamRecord.cpp",
+    "output": "libcustom_seqlib.a.p/contrib_SeqLib_src_BamRecord.cpp.obj"
+  },
+  {
+    "directory": "C:\\mps_windows\\freebayes\\build",
+    "command": "\"c++\" \"-Ilibcustom_seqlib.a.p\" \"-I.\" \"-I..\" \"-I../contrib/SeqLib\" \"-fdiagnostics-color=always\" \"-D_GLIBCXX_ASSERTIONS=1\" \"-D_FILE_OFFSET_BITS=64\" \"-std=c++17\" \"-O3\" \"-Wno-maybe-uninitialized\" \"-D_USE_MATH_DEFINES\" \"-DTTMATH_NOASM\" -MD -MQ libcustom_seqlib.a.p/contrib_SeqLib_src_BamHeader.cpp.obj -MF \"libcustom_seqlib.a.p/contrib_SeqLib_src_BamHeader.cpp.obj.d\" -o libcustom_seqlib.a.p/contrib_SeqLib_src_BamHeader.cpp.obj \"-c\" ../contrib/SeqLib/src/BamHeader.cpp",
+    "file": "../contrib/SeqLib/src/BamHeader.cpp",
+    "output": "libcustom_seqlib.a.p/contrib_SeqLib_src_BamHeader.cpp.obj"
+  },
+  {
+    "directory": "C:\\mps_windows\\freebayes\\build",
+    "command": "\"c++\" \"-Ilibcustom_seqlib.a.p\" \"-I.\" \"-I..\" \"-I../contrib/SeqLib\" \"-fdiagnostics-color=always\" \"-D_GLIBCXX_ASSERTIONS=1\" \"-D_FILE_OFFSET_BITS=64\" \"-std=c++17\" \"-O3\" \"-Wno-maybe-uninitialized\" \"-D_USE_MATH_DEFINES\" \"-DTTMATH_NOASM\" -MD -MQ libcustom_seqlib.a.p/contrib_SeqLib_src_BamWriter.cpp.obj -MF \"libcustom_seqlib.a.p/contrib_SeqLib_src_BamWriter.cpp.obj.d\" -o libcustom_seqlib.a.p/contrib_SeqLib_src_BamWriter.cpp.obj \"-c\" ../contrib/SeqLib/src/BamWriter.cpp",
+    "file": "../contrib/SeqLib/src/BamWriter.cpp",
+    "output": "libcustom_seqlib.a.p/contrib_SeqLib_src_BamWriter.cpp.obj"
+  },
+  {
+    "directory": "C:\\mps_windows\\freebayes\\build",
+    "command": "\"c++\" \"-Ilibcustom_seqlib.a.p\" \"-I.\" \"-I..\" \"-I../contrib/SeqLib\" \"-fdiagnostics-color=always\" \"-D_GLIBCXX_ASSERTIONS=1\" \"-D_FILE_OFFSET_BITS=64\" \"-std=c++17\" \"-O3\" \"-Wno-maybe-uninitialized\" \"-D_USE_MATH_DEFINES\" \"-DTTMATH_NOASM\" -MD -MQ libcustom_seqlib.a.p/contrib_SeqLib_src_GenomicRegion.cpp.obj -MF \"libcustom_seqlib.a.p/contrib_SeqLib_src_GenomicRegion.cpp.obj.d\" -o libcustom_seqlib.a.p/contrib_SeqLib_src_GenomicRegion.cpp.obj \"-c\" ../contrib/SeqLib/src/GenomicRegion.cpp",
+    "file": "../contrib/SeqLib/src/GenomicRegion.cpp",
+    "output": "libcustom_seqlib.a.p/contrib_SeqLib_src_GenomicRegion.cpp.obj"
+  },
+  {
+    "directory": "C:\\mps_windows\\freebayes\\build",
+    "command": "\"c++\" \"-Ilibcustom_seqlib.a.p\" \"-I.\" \"-I..\" \"-I../contrib/SeqLib\" \"-fdiagnostics-color=always\" \"-D_GLIBCXX_ASSERTIONS=1\" \"-D_FILE_OFFSET_BITS=64\" \"-std=c++17\" \"-O3\" \"-Wno-maybe-uninitialized\" \"-D_USE_MATH_DEFINES\" \"-DTTMATH_NOASM\" -MD -MQ libcustom_seqlib.a.p/contrib_SeqLib_src_ssw_cpp.cpp.obj -MF \"libcustom_seqlib.a.p/contrib_SeqLib_src_ssw_cpp.cpp.obj.d\" -o libcustom_seqlib.a.p/contrib_SeqLib_src_ssw_cpp.cpp.obj \"-c\" ../contrib/SeqLib/src/ssw_cpp.cpp",
+    "file": "../contrib/SeqLib/src/ssw_cpp.cpp",
+    "output": "libcustom_seqlib.a.p/contrib_SeqLib_src_ssw_cpp.cpp.obj"
+  },
+  {
+    "directory": "C:\\mps_windows\\freebayes\\build",
+    "command": "\"cc\" \"-Ilibcustom_seqlib.a.p\" \"-I.\" \"-I..\" \"-I../contrib/SeqLib\" \"-fdiagnostics-color=always\" \"-D_FILE_OFFSET_BITS=64\" \"-O3\" \"-D_USE_MATH_DEFINES\" -MD -MQ libcustom_seqlib.a.p/contrib_SeqLib_src_ssw.c.obj -MF \"libcustom_seqlib.a.p/contrib_SeqLib_src_ssw.c.obj.d\" -o libcustom_seqlib.a.p/contrib_SeqLib_src_ssw.c.obj \"-c\" ../contrib/SeqLib/src/ssw.c",
+    "file": "../contrib/SeqLib/src/ssw.c",
+    "output": "libcustom_seqlib.a.p/contrib_SeqLib_src_ssw.c.obj"
+  },
+  {
+    "directory": "C:\\mps_windows\\freebayes\\build",
+    "command": "\"c++\" \"-Ilibfreebayes_common.a.p\" \"-I.\" \"-I..\" \"-I../src\" \"-I../contrib/ttmath\" \"-I../contrib/SeqLib\" \"-fdiagnostics-color=always\" \"-D_GLIBCXX_ASSERTIONS=1\" \"-D_FILE_OFFSET_BITS=64\" \"-Wall\" \"-Winvalid-pch\" \"-std=c++17\" \"-O3\" \"-Wno-maybe-uninitialized\" \"-D_USE_MATH_DEFINES\" \"-DTTMATH_NOASM\" \"-pthread\" \"-fpermissive\" \"-Wno-reorder\" \"-Wno-sign-compare\" \"-Wno-unused-variable\" \"-Wno-unused-but-set-variable\" -MD -MQ libfreebayes_common.a.p/src_Allele.cpp.obj -MF \"libfreebayes_common.a.p/src_Allele.cpp.obj.d\" -o libfreebayes_common.a.p/src_Allele.cpp.obj \"-c\" ../src/Allele.cpp",
+    "file": "../src/Allele.cpp",
+    "output": "libfreebayes_common.a.p/src_Allele.cpp.obj"
+  },
+  {
+    "directory": "C:\\mps_windows\\freebayes\\build",
+    "command": "\"c++\" \"-Ilibfreebayes_common.a.p\" \"-I.\" \"-I..\" \"-I../src\" \"-I../contrib/ttmath\" \"-I../contrib/SeqLib\" \"-fdiagnostics-color=always\" \"-D_GLIBCXX_ASSERTIONS=1\" \"-D_FILE_OFFSET_BITS=64\" \"-Wall\" \"-Winvalid-pch\" \"-std=c++17\" \"-O3\" \"-Wno-maybe-uninitialized\" \"-D_USE_MATH_DEFINES\" \"-DTTMATH_NOASM\" \"-pthread\" \"-fpermissive\" \"-Wno-reorder\" \"-Wno-sign-compare\" \"-Wno-unused-variable\" \"-Wno-unused-but-set-variable\" -MD -MQ libfreebayes_common.a.p/src_AlleleParser.cpp.obj -MF \"libfreebayes_common.a.p/src_AlleleParser.cpp.obj.d\" -o libfreebayes_common.a.p/src_AlleleParser.cpp.obj \"-c\" ../src/AlleleParser.cpp",
+    "file": "../src/AlleleParser.cpp",
+    "output": "libfreebayes_common.a.p/src_AlleleParser.cpp.obj"
+  },
+  {
+    "directory": "C:\\mps_windows\\freebayes\\build",
+    "command": "\"c++\" \"-Ilibfreebayes_common.a.p\" \"-I.\" \"-I..\" \"-I../src\" \"-I../contrib/ttmath\" \"-I../contrib/SeqLib\" \"-fdiagnostics-color=always\" \"-D_GLIBCXX_ASSERTIONS=1\" \"-D_FILE_OFFSET_BITS=64\" \"-Wall\" \"-Winvalid-pch\" \"-std=c++17\" \"-O3\" \"-Wno-maybe-uninitialized\" \"-D_USE_MATH_DEFINES\" \"-DTTMATH_NOASM\" \"-pthread\" \"-fpermissive\" \"-Wno-reorder\" \"-Wno-sign-compare\" \"-Wno-unused-variable\" \"-Wno-unused-but-set-variable\" -MD -MQ libfreebayes_common.a.p/src_BedReader.cpp.obj -MF \"libfreebayes_common.a.p/src_BedReader.cpp.obj.d\" -o libfreebayes_common.a.p/src_BedReader.cpp.obj \"-c\" ../src/BedReader.cpp",
+    "file": "../src/BedReader.cpp",
+    "output": "libfreebayes_common.a.p/src_BedReader.cpp.obj"
+  },
+  {
+    "directory": "C:\\mps_windows\\freebayes\\build",
+    "command": "\"c++\" \"-Ilibfreebayes_common.a.p\" \"-I.\" \"-I..\" \"-I../src\" \"-I../contrib/ttmath\" \"-I../contrib/SeqLib\" \"-fdiagnostics-color=always\" \"-D_GLIBCXX_ASSERTIONS=1\" \"-D_FILE_OFFSET_BITS=64\" \"-Wall\" \"-Winvalid-pch\" \"-std=c++17\" \"-O3\" \"-Wno-maybe-uninitialized\" \"-D_USE_MATH_DEFINES\" \"-DTTMATH_NOASM\" \"-pthread\" \"-fpermissive\" \"-Wno-reorder\" \"-Wno-sign-compare\" \"-Wno-unused-variable\" \"-Wno-unused-but-set-variable\" -MD -MQ libfreebayes_common.a.p/src_Bias.cpp.obj -MF \"libfreebayes_common.a.p/src_Bias.cpp.obj.d\" -o libfreebayes_common.a.p/src_Bias.cpp.obj \"-c\" ../src/Bias.cpp",
+    "file": "../src/Bias.cpp",
+    "output": "libfreebayes_common.a.p/src_Bias.cpp.obj"
+  },
+  {
+    "directory": "C:\\mps_windows\\freebayes\\build",
+    "command": "\"c++\" \"-Ilibfreebayes_common.a.p\" \"-I.\" \"-I..\" \"-I../src\" \"-I../contrib/ttmath\" \"-I../contrib/SeqLib\" \"-fdiagnostics-color=always\" \"-D_GLIBCXX_ASSERTIONS=1\" \"-D_FILE_OFFSET_BITS=64\" \"-Wall\" \"-Winvalid-pch\" \"-std=c++17\" \"-O3\" \"-Wno-maybe-uninitialized\" \"-D_USE_MATH_DEFINES\" \"-DTTMATH_NOASM\" \"-pthread\" \"-fpermissive\" \"-Wno-reorder\" \"-Wno-sign-compare\" \"-Wno-unused-variable\" \"-Wno-unused-but-set-variable\" -MD -MQ libfreebayes_common.a.p/src_CNV.cpp.obj -MF \"libfreebayes_common.a.p/src_CNV.cpp.obj.d\" -o libfreebayes_common.a.p/src_CNV.cpp.obj \"-c\" ../src/CNV.cpp",
+    "file": "../src/CNV.cpp",
+    "output": "libfreebayes_common.a.p/src_CNV.cpp.obj"
+  },
+  {
+    "directory": "C:\\mps_windows\\freebayes\\build",
+    "command": "\"c++\" \"-Ilibfreebayes_common.a.p\" \"-I.\" \"-I..\" \"-I../src\" \"-I../contrib/ttmath\" \"-I../contrib/SeqLib\" \"-fdiagnostics-color=always\" \"-D_GLIBCXX_ASSERTIONS=1\" \"-D_FILE_OFFSET_BITS=64\" \"-Wall\" \"-Winvalid-pch\" \"-std=c++17\" \"-O3\" \"-Wno-maybe-uninitialized\" \"-D_USE_MATH_DEFINES\" \"-DTTMATH_NOASM\" \"-pthread\" \"-fpermissive\" \"-Wno-reorder\" \"-Wno-sign-compare\" \"-Wno-unused-variable\" \"-Wno-unused-but-set-variable\" -MD -MQ libfreebayes_common.a.p/src_Contamination.cpp.obj -MF \"libfreebayes_common.a.p/src_Contamination.cpp.obj.d\" -o libfreebayes_common.a.p/src_Contamination.cpp.obj \"-c\" ../src/Contamination.cpp",
+    "file": "../src/Contamination.cpp",
+    "output": "libfreebayes_common.a.p/src_Contamination.cpp.obj"
+  },
+  {
+    "directory": "C:\\mps_windows\\freebayes\\build",
+    "command": "\"c++\" \"-Ilibfreebayes_common.a.p\" \"-I.\" \"-I..\" \"-I../src\" \"-I../contrib/ttmath\" \"-I../contrib/SeqLib\" \"-fdiagnostics-color=always\" \"-D_GLIBCXX_ASSERTIONS=1\" \"-D_FILE_OFFSET_BITS=64\" \"-Wall\" \"-Winvalid-pch\" \"-std=c++17\" \"-O3\" \"-Wno-maybe-uninitialized\" \"-D_USE_MATH_DEFINES\" \"-DTTMATH_NOASM\" \"-pthread\" \"-fpermissive\" \"-Wno-reorder\" \"-Wno-sign-compare\" \"-Wno-unused-variable\" \"-Wno-unused-but-set-variable\" -MD -MQ libfreebayes_common.a.p/src_DataLikelihood.cpp.obj -MF \"libfreebayes_common.a.p/src_DataLikelihood.cpp.obj.d\" -o libfreebayes_common.a.p/src_DataLikelihood.cpp.obj \"-c\" ../src/DataLikelihood.cpp",
+    "file": "../src/DataLikelihood.cpp",
+    "output": "libfreebayes_common.a.p/src_DataLikelihood.cpp.obj"
+  },
+  {
+    "directory": "C:\\mps_windows\\freebayes\\build",
+    "command": "\"c++\" \"-Ilibfreebayes_common.a.p\" \"-I.\" \"-I..\" \"-I../src\" \"-I../contrib/ttmath\" \"-I../contrib/SeqLib\" \"-fdiagnostics-color=always\" \"-D_GLIBCXX_ASSERTIONS=1\" \"-D_FILE_OFFSET_BITS=64\" \"-Wall\" \"-Winvalid-pch\" \"-std=c++17\" \"-O3\" \"-Wno-maybe-uninitialized\" \"-D_USE_MATH_DEFINES\" \"-DTTMATH_NOASM\" \"-pthread\" \"-fpermissive\" \"-Wno-reorder\" \"-Wno-sign-compare\" \"-Wno-unused-variable\" \"-Wno-unused-but-set-variable\" -MD -MQ libfreebayes_common.a.p/src_Dirichlet.cpp.obj -MF \"libfreebayes_common.a.p/src_Dirichlet.cpp.obj.d\" -o libfreebayes_common.a.p/src_Dirichlet.cpp.obj \"-c\" ../src/Dirichlet.cpp",
+    "file": "../src/Dirichlet.cpp",
+    "output": "libfreebayes_common.a.p/src_Dirichlet.cpp.obj"
+  },
+  {
+    "directory": "C:\\mps_windows\\freebayes\\build",
+    "command": "\"c++\" \"-Ilibfreebayes_common.a.p\" \"-I.\" \"-I..\" \"-I../src\" \"-I../contrib/ttmath\" \"-I../contrib/SeqLib\" \"-fdiagnostics-color=always\" \"-D_GLIBCXX_ASSERTIONS=1\" \"-D_FILE_OFFSET_BITS=64\" \"-Wall\" \"-Winvalid-pch\" \"-std=c++17\" \"-O3\" \"-Wno-maybe-uninitialized\" \"-D_USE_MATH_DEFINES\" \"-DTTMATH_NOASM\" \"-pthread\" \"-fpermissive\" \"-Wno-reorder\" \"-Wno-sign-compare\" \"-Wno-unused-variable\" \"-Wno-unused-but-set-variable\" -MD -MQ libfreebayes_common.a.p/src_Ewens.cpp.obj -MF \"libfreebayes_common.a.p/src_Ewens.cpp.obj.d\" -o libfreebayes_common.a.p/src_Ewens.cpp.obj \"-c\" ../src/Ewens.cpp",
+    "file": "../src/Ewens.cpp",
+    "output": "libfreebayes_common.a.p/src_Ewens.cpp.obj"
+  },
+  {
+    "directory": "C:\\mps_windows\\freebayes\\build",
+    "command": "\"c++\" \"-Ilibfreebayes_common.a.p\" \"-I.\" \"-I..\" \"-I../src\" \"-I../contrib/ttmath\" \"-I../contrib/SeqLib\" \"-fdiagnostics-color=always\" \"-D_GLIBCXX_ASSERTIONS=1\" \"-D_FILE_OFFSET_BITS=64\" \"-Wall\" \"-Winvalid-pch\" \"-std=c++17\" \"-O3\" \"-Wno-maybe-uninitialized\" \"-D_USE_MATH_DEFINES\" \"-DTTMATH_NOASM\" \"-pthread\" \"-fpermissive\" \"-Wno-reorder\" \"-Wno-sign-compare\" \"-Wno-unused-variable\" \"-Wno-unused-but-set-variable\" -MD -MQ libfreebayes_common.a.p/src_FBFasta.cpp.obj -MF \"libfreebayes_common.a.p/src_FBFasta.cpp.obj.d\" -o libfreebayes_common.a.p/src_FBFasta.cpp.obj \"-c\" ../src/FBFasta.cpp",
+    "file": "../src/FBFasta.cpp",
+    "output": "libfreebayes_common.a.p/src_FBFasta.cpp.obj"
+  },
+  {
+    "directory": "C:\\mps_windows\\freebayes\\build",
+    "command": "\"c++\" \"-Ilibfreebayes_common.a.p\" \"-I.\" \"-I..\" \"-I../src\" \"-I../contrib/ttmath\" \"-I../contrib/SeqLib\" \"-fdiagnostics-color=always\" \"-D_GLIBCXX_ASSERTIONS=1\" \"-D_FILE_OFFSET_BITS=64\" \"-Wall\" \"-Winvalid-pch\" \"-std=c++17\" \"-O3\" \"-Wno-maybe-uninitialized\" \"-D_USE_MATH_DEFINES\" \"-DTTMATH_NOASM\" \"-pthread\" \"-fpermissive\" \"-Wno-reorder\" \"-Wno-sign-compare\" \"-Wno-unused-variable\" \"-Wno-unused-but-set-variable\" -MD -MQ libfreebayes_common.a.p/src_Genotype.cpp.obj -MF \"libfreebayes_common.a.p/src_Genotype.cpp.obj.d\" -o libfreebayes_common.a.p/src_Genotype.cpp.obj \"-c\" ../src/Genotype.cpp",
+    "file": "../src/Genotype.cpp",
+    "output": "libfreebayes_common.a.p/src_Genotype.cpp.obj"
+  },
+  {
+    "directory": "C:\\mps_windows\\freebayes\\build",
+    "command": "\"c++\" \"-Ilibfreebayes_common.a.p\" \"-I.\" \"-I..\" \"-I../src\" \"-I../contrib/ttmath\" \"-I../contrib/SeqLib\" \"-fdiagnostics-color=always\" \"-D_GLIBCXX_ASSERTIONS=1\" \"-D_FILE_OFFSET_BITS=64\" \"-Wall\" \"-Winvalid-pch\" \"-std=c++17\" \"-O3\" \"-Wno-maybe-uninitialized\" \"-D_USE_MATH_DEFINES\" \"-DTTMATH_NOASM\" \"-pthread\" \"-fpermissive\" \"-Wno-reorder\" \"-Wno-sign-compare\" \"-Wno-unused-variable\" \"-Wno-unused-but-set-variable\" -MD -MQ libfreebayes_common.a.p/src_IndelAllele.cpp.obj -MF \"libfreebayes_common.a.p/src_IndelAllele.cpp.obj.d\" -o libfreebayes_common.a.p/src_IndelAllele.cpp.obj \"-c\" ../src/IndelAllele.cpp",
+    "file": "../src/IndelAllele.cpp",
+    "output": "libfreebayes_common.a.p/src_IndelAllele.cpp.obj"
+  },
+  {
+    "directory": "C:\\mps_windows\\freebayes\\build",
+    "command": "\"c++\" \"-Ilibfreebayes_common.a.p\" \"-I.\" \"-I..\" \"-I../src\" \"-I../contrib/ttmath\" \"-I../contrib/SeqLib\" \"-fdiagnostics-color=always\" \"-D_GLIBCXX_ASSERTIONS=1\" \"-D_FILE_OFFSET_BITS=64\" \"-Wall\" \"-Winvalid-pch\" \"-std=c++17\" \"-O3\" \"-Wno-maybe-uninitialized\" \"-D_USE_MATH_DEFINES\" \"-DTTMATH_NOASM\" \"-pthread\" \"-fpermissive\" \"-Wno-reorder\" \"-Wno-sign-compare\" \"-Wno-unused-variable\" \"-Wno-unused-but-set-variable\" -MD -MQ libfreebayes_common.a.p/src_LeftAlign.cpp.obj -MF \"libfreebayes_common.a.p/src_LeftAlign.cpp.obj.d\" -o libfreebayes_common.a.p/src_LeftAlign.cpp.obj \"-c\" ../src/LeftAlign.cpp",
+    "file": "../src/LeftAlign.cpp",
+    "output": "libfreebayes_common.a.p/src_LeftAlign.cpp.obj"
+  },
+  {
+    "directory": "C:\\mps_windows\\freebayes\\build",
+    "command": "\"c++\" \"-Ilibfreebayes_common.a.p\" \"-I.\" \"-I..\" \"-I../src\" \"-I../contrib/ttmath\" \"-I../contrib/SeqLib\" \"-fdiagnostics-color=always\" \"-D_GLIBCXX_ASSERTIONS=1\" \"-D_FILE_OFFSET_BITS=64\" \"-Wall\" \"-Winvalid-pch\" \"-std=c++17\" \"-O3\" \"-Wno-maybe-uninitialized\" \"-D_USE_MATH_DEFINES\" \"-DTTMATH_NOASM\" \"-pthread\" \"-fpermissive\" \"-Wno-reorder\" \"-Wno-sign-compare\" \"-Wno-unused-variable\" \"-Wno-unused-but-set-variable\" -MD -MQ libfreebayes_common.a.p/src_Marginals.cpp.obj -MF \"libfreebayes_common.a.p/src_Marginals.cpp.obj.d\" -o libfreebayes_common.a.p/src_Marginals.cpp.obj \"-c\" ../src/Marginals.cpp",
+    "file": "../src/Marginals.cpp",
+    "output": "libfreebayes_common.a.p/src_Marginals.cpp.obj"
+  },
+  {
+    "directory": "C:\\mps_windows\\freebayes\\build",
+    "command": "\"c++\" \"-Ilibfreebayes_common.a.p\" \"-I.\" \"-I..\" \"-I../src\" \"-I../contrib/ttmath\" \"-I../contrib/SeqLib\" \"-fdiagnostics-color=always\" \"-D_GLIBCXX_ASSERTIONS=1\" \"-D_FILE_OFFSET_BITS=64\" \"-Wall\" \"-Winvalid-pch\" \"-std=c++17\" \"-O3\" \"-Wno-maybe-uninitialized\" \"-D_USE_MATH_DEFINES\" \"-DTTMATH_NOASM\" \"-pthread\" \"-fpermissive\" \"-Wno-reorder\" \"-Wno-sign-compare\" \"-Wno-unused-variable\" \"-Wno-unused-but-set-variable\" -MD -MQ libfreebayes_common.a.p/src_Multinomial.cpp.obj -MF \"libfreebayes_common.a.p/src_Multinomial.cpp.obj.d\" -o libfreebayes_common.a.p/src_Multinomial.cpp.obj \"-c\" ../src/Multinomial.cpp",
+    "file": "../src/Multinomial.cpp",
+    "output": "libfreebayes_common.a.p/src_Multinomial.cpp.obj"
+  },
+  {
+    "directory": "C:\\mps_windows\\freebayes\\build",
+    "command": "\"c++\" \"-Ilibfreebayes_common.a.p\" \"-I.\" \"-I..\" \"-I../src\" \"-I../contrib/ttmath\" \"-I../contrib/SeqLib\" \"-fdiagnostics-color=always\" \"-D_GLIBCXX_ASSERTIONS=1\" \"-D_FILE_OFFSET_BITS=64\" \"-Wall\" \"-Winvalid-pch\" \"-std=c++17\" \"-O3\" \"-Wno-maybe-uninitialized\" \"-D_USE_MATH_DEFINES\" \"-DTTMATH_NOASM\" \"-pthread\" \"-fpermissive\" \"-Wno-reorder\" \"-Wno-sign-compare\" \"-Wno-unused-variable\" \"-Wno-unused-but-set-variable\" -MD -MQ libfreebayes_common.a.p/src_NonCall.cpp.obj -MF \"libfreebayes_common.a.p/src_NonCall.cpp.obj.d\" -o libfreebayes_common.a.p/src_NonCall.cpp.obj \"-c\" ../src/NonCall.cpp",
+    "file": "../src/NonCall.cpp",
+    "output": "libfreebayes_common.a.p/src_NonCall.cpp.obj"
+  },
+  {
+    "directory": "C:\\mps_windows\\freebayes\\build",
+    "command": "\"c++\" \"-Ilibfreebayes_common.a.p\" \"-I.\" \"-I..\" \"-I../src\" \"-I../contrib/ttmath\" \"-I../contrib/SeqLib\" \"-fdiagnostics-color=always\" \"-D_GLIBCXX_ASSERTIONS=1\" \"-D_FILE_OFFSET_BITS=64\" \"-Wall\" \"-Winvalid-pch\" \"-std=c++17\" \"-O3\" \"-Wno-maybe-uninitialized\" \"-D_USE_MATH_DEFINES\" \"-DTTMATH_NOASM\" \"-pthread\" \"-fpermissive\" \"-Wno-reorder\" \"-Wno-sign-compare\" \"-Wno-unused-variable\" \"-Wno-unused-but-set-variable\" -MD -MQ libfreebayes_common.a.p/src_Parameters.cpp.obj -MF \"libfreebayes_common.a.p/src_Parameters.cpp.obj.d\" -o libfreebayes_common.a.p/src_Parameters.cpp.obj \"-c\" ../src/Parameters.cpp",
+    "file": "../src/Parameters.cpp",
+    "output": "libfreebayes_common.a.p/src_Parameters.cpp.obj"
+  },
+  {
+    "directory": "C:\\mps_windows\\freebayes\\build",
+    "command": "\"c++\" \"-Ilibfreebayes_common.a.p\" \"-I.\" \"-I..\" \"-I../src\" \"-I../contrib/ttmath\" \"-I../contrib/SeqLib\" \"-fdiagnostics-color=always\" \"-D_GLIBCXX_ASSERTIONS=1\" \"-D_FILE_OFFSET_BITS=64\" \"-Wall\" \"-Winvalid-pch\" \"-std=c++17\" \"-O3\" \"-Wno-maybe-uninitialized\" \"-D_USE_MATH_DEFINES\" \"-DTTMATH_NOASM\" \"-pthread\" \"-fpermissive\" \"-Wno-reorder\" \"-Wno-sign-compare\" \"-Wno-unused-variable\" \"-Wno-unused-but-set-variable\" -MD -MQ libfreebayes_common.a.p/src_Result.cpp.obj -MF \"libfreebayes_common.a.p/src_Result.cpp.obj.d\" -o libfreebayes_common.a.p/src_Result.cpp.obj \"-c\" ../src/Result.cpp",
+    "file": "../src/Result.cpp",
+    "output": "libfreebayes_common.a.p/src_Result.cpp.obj"
+  },
+  {
+    "directory": "C:\\mps_windows\\freebayes\\build",
+    "command": "\"c++\" \"-Ilibfreebayes_common.a.p\" \"-I.\" \"-I..\" \"-I../src\" \"-I../contrib/ttmath\" \"-I../contrib/SeqLib\" \"-fdiagnostics-color=always\" \"-D_GLIBCXX_ASSERTIONS=1\" \"-D_FILE_OFFSET_BITS=64\" \"-Wall\" \"-Winvalid-pch\" \"-std=c++17\" \"-O3\" \"-Wno-maybe-uninitialized\" \"-D_USE_MATH_DEFINES\" \"-DTTMATH_NOASM\" \"-pthread\" \"-fpermissive\" \"-Wno-reorder\" \"-Wno-sign-compare\" \"-Wno-unused-variable\" \"-Wno-unused-but-set-variable\" -MD -MQ libfreebayes_common.a.p/src_ResultData.cpp.obj -MF \"libfreebayes_common.a.p/src_ResultData.cpp.obj.d\" -o libfreebayes_common.a.p/src_ResultData.cpp.obj \"-c\" ../src/ResultData.cpp",
+    "file": "../src/ResultData.cpp",
+    "output": "libfreebayes_common.a.p/src_ResultData.cpp.obj"
+  },
+  {
+    "directory": "C:\\mps_windows\\freebayes\\build",
+    "command": "\"c++\" \"-Ilibfreebayes_common.a.p\" \"-I.\" \"-I..\" \"-I../src\" \"-I../contrib/ttmath\" \"-I../contrib/SeqLib\" \"-fdiagnostics-color=always\" \"-D_GLIBCXX_ASSERTIONS=1\" \"-D_FILE_OFFSET_BITS=64\" \"-Wall\" \"-Winvalid-pch\" \"-std=c++17\" \"-O3\" \"-Wno-maybe-uninitialized\" \"-D_USE_MATH_DEFINES\" \"-DTTMATH_NOASM\" \"-pthread\" \"-fpermissive\" \"-Wno-reorder\" \"-Wno-sign-compare\" \"-Wno-unused-variable\" \"-Wno-unused-but-set-variable\" -MD -MQ libfreebayes_common.a.p/src_Sample.cpp.obj -MF \"libfreebayes_common.a.p/src_Sample.cpp.obj.d\" -o libfreebayes_common.a.p/src_Sample.cpp.obj \"-c\" ../src/Sample.cpp",
+    "file": "../src/Sample.cpp",
+    "output": "libfreebayes_common.a.p/src_Sample.cpp.obj"
+  },
+  {
+    "directory": "C:\\mps_windows\\freebayes\\build",
+    "command": "\"c++\" \"-Ilibfreebayes_common.a.p\" \"-I.\" \"-I..\" \"-I../src\" \"-I../contrib/ttmath\" \"-I../contrib/SeqLib\" \"-fdiagnostics-color=always\" \"-D_GLIBCXX_ASSERTIONS=1\" \"-D_FILE_OFFSET_BITS=64\" \"-Wall\" \"-Winvalid-pch\" \"-std=c++17\" \"-O3\" \"-Wno-maybe-uninitialized\" \"-D_USE_MATH_DEFINES\" \"-DTTMATH_NOASM\" \"-pthread\" \"-fpermissive\" \"-Wno-reorder\" \"-Wno-sign-compare\" \"-Wno-unused-variable\" \"-Wno-unused-but-set-variable\" -MD -MQ libfreebayes_common.a.p/src_SegfaultHandler.cpp.obj -MF \"libfreebayes_common.a.p/src_SegfaultHandler.cpp.obj.d\" -o libfreebayes_common.a.p/src_SegfaultHandler.cpp.obj \"-c\" ../src/SegfaultHandler.cpp",
+    "file": "../src/SegfaultHandler.cpp",
+    "output": "libfreebayes_common.a.p/src_SegfaultHandler.cpp.obj"
+  },
+  {
+    "directory": "C:\\mps_windows\\freebayes\\build",
+    "command": "\"c++\" \"-Ilibfreebayes_common.a.p\" \"-I.\" \"-I..\" \"-I../src\" \"-I../contrib/ttmath\" \"-I../contrib/SeqLib\" \"-fdiagnostics-color=always\" \"-D_GLIBCXX_ASSERTIONS=1\" \"-D_FILE_OFFSET_BITS=64\" \"-Wall\" \"-Winvalid-pch\" \"-std=c++17\" \"-O3\" \"-Wno-maybe-uninitialized\" \"-D_USE_MATH_DEFINES\" \"-DTTMATH_NOASM\" \"-pthread\" \"-fpermissive\" \"-Wno-reorder\" \"-Wno-sign-compare\" \"-Wno-unused-variable\" \"-Wno-unused-but-set-variable\" -MD -MQ libfreebayes_common.a.p/src_Utility.cpp.obj -MF \"libfreebayes_common.a.p/src_Utility.cpp.obj.d\" -o libfreebayes_common.a.p/src_Utility.cpp.obj \"-c\" ../src/Utility.cpp",
+    "file": "../src/Utility.cpp",
+    "output": "libfreebayes_common.a.p/src_Utility.cpp.obj"
+  },
+  {
+    "directory": "C:\\mps_windows\\freebayes\\build",
+    "command": "\"c++\" \"-Ifreebayes.exe.p\" \"-I.\" \"-I..\" \"-I../src\" \"-I../contrib/ttmath\" \"-I../contrib/SeqLib\" \"-fdiagnostics-color=always\" \"-D_GLIBCXX_ASSERTIONS=1\" \"-D_FILE_OFFSET_BITS=64\" \"-Wall\" \"-Winvalid-pch\" \"-std=c++17\" \"-O3\" \"-Wno-maybe-uninitialized\" \"-D_USE_MATH_DEFINES\" \"-DTTMATH_NOASM\" \"-pthread\" \"-fpermissive\" \"-Wno-reorder\" \"-Wno-sign-compare\" \"-Wno-unused-variable\" \"-Wno-unused-but-set-variable\" -MD -MQ freebayes.exe.p/src_freebayes.cpp.obj -MF \"freebayes.exe.p/src_freebayes.cpp.obj.d\" -o freebayes.exe.p/src_freebayes.cpp.obj \"-c\" ../src/freebayes.cpp",
+    "file": "../src/freebayes.cpp",
+    "output": "freebayes.exe.p/src_freebayes.cpp.obj"
+  },
+  {
+    "directory": "C:\\mps_windows\\freebayes\\build",
+    "command": "\"c++\" \"-Ibamleftalign.exe.p\" \"-I.\" \"-I..\" \"-I../src\" \"-I../contrib/ttmath\" \"-I../contrib/SeqLib\" \"-fdiagnostics-color=always\" \"-D_GLIBCXX_ASSERTIONS=1\" \"-D_FILE_OFFSET_BITS=64\" \"-Wall\" \"-Winvalid-pch\" \"-std=c++17\" \"-O3\" \"-Wno-maybe-uninitialized\" \"-D_USE_MATH_DEFINES\" \"-DTTMATH_NOASM\" \"-pthread\" \"-fpermissive\" \"-Wno-reorder\" \"-Wno-sign-compare\" \"-Wno-unused-variable\" \"-Wno-unused-but-set-variable\" -MD -MQ bamleftalign.exe.p/src_bamleftalign.cpp.obj -MF \"bamleftalign.exe.p/src_bamleftalign.cpp.obj.d\" -o bamleftalign.exe.p/src_bamleftalign.cpp.obj \"-c\" ../src/bamleftalign.cpp",
+    "file": "../src/bamleftalign.cpp",
+    "output": "bamleftalign.exe.p/src_bamleftalign.cpp.obj"
+  }
+]
